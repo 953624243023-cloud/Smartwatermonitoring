@@ -1,0 +1,7 @@
+Smart Water Monitoring System – Problem Statement
+
+Traditional water monitoring systems have limited real-time monitoring capabilities. They often fail to identify water leakage, sudden changes in water quality, abnormal water consumption and unexpected water shortages at an early stage.
+
+Manual monitoring can cause delays in detecting problems, resulting in water wastage and inefficient water management.
+
+Our project aims to integrate AI with IoT-based water monitoring to predict water quality changes, detect possible leakages, analyse water consumption patterns and provide intelligent alerts for efficient water management. 
